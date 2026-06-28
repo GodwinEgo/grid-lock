@@ -1,0 +1,7 @@
+# Godot 4
+.godot/
+export/
+*.import
+*.translation
+*.export_credentials
+android/
